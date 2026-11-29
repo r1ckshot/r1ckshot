@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-11-28 -->
+<!-- date: 2026-11-29 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Galatians 5:5 For we through the Spirit wait for the hope of righteousness by faith.
+Psalm 18:42 Then did I beat them small as the dust before the wind: I did cast them out as the dirt in the streets.
 
-Yesterday: 20 private commits — a tax-comparison web app.
+2 days ago: 20 private commits — a tax-comparison web app.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
