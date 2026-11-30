@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-11-29 -->
+<!-- date: 2026-11-30 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Psalm 18:42 Then did I beat them small as the dust before the wind: I did cast them out as the dirt in the streets.
+Ecclesiastes 10:6 Folly is set in great dignity, and the rich sit in low place.
 
-2 days ago: 20 private commits — a tax-comparison web app.
+Yesterday: 1 private commit — a tax-comparison web app.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
