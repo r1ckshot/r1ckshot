@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-01 -->
+<!-- date: 2026-12-02 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-2 Corinthians 1:23 Moreover I call God for a record upon my soul, that to spare you I came not as yet unto Corinth.
+Matthew 11:23 And thou, Capernaum, which art exalted unto heaven, shalt be brought down to hell: for if the mighty works, which have been done in thee, had been done in Sodom, it would have remained until this day.
 
-Yesterday: 48 private commits — short videos that spread God's Word, an MLOps project on phishing URL detection and a tax-comparison web app.
+Yesterday: 63 private commits — short videos that spread God's Word, a tax-comparison web app and an MLOps project on phishing URL detection.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
