@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-02 -->
+<!-- date: 2026-12-03 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Matthew 11:23 And thou, Capernaum, which art exalted unto heaven, shalt be brought down to hell: for if the mighty works, which have been done in thee, had been done in Sodom, it would have remained until this day.
+Exodus 16:26 Six days ye shall gather it; but on the seventh day, which is the sabbath, in it there shall be none.
 
-Yesterday: 63 private commits — short videos that spread God's Word, a tax-comparison web app and an MLOps project on phishing URL detection.
+Yesterday: 39 private commits — short videos that spread God's Word, a tax-comparison web app and a personal automation agent.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
