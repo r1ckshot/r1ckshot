@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-03 -->
+<!-- date: 2026-12-04 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Exodus 16:26 Six days ye shall gather it; but on the seventh day, which is the sabbath, in it there shall be none.
+Genesis 19:9 And they said, Stand back. And they said again, This one fellow came in to sojourn, and he will needs be a judge: now will we deal worse with thee, than with them. And they pressed sore upon the man, even Lot, and came near to break the door.
 
-Yesterday: 39 private commits — short videos that spread God's Word, a tax-comparison web app and a personal automation agent.
+Yesterday: 3 commits to team-marketplace and 1 commit to YagodaKarpat. Private: 55 commits — a tax-comparison web app, short videos that spread God's Word, a personal automation agent and 2 other projects.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
