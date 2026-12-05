@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-04 -->
+<!-- date: 2026-12-05 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Genesis 19:9 And they said, Stand back. And they said again, This one fellow came in to sojourn, and he will needs be a judge: now will we deal worse with thee, than with them. And they pressed sore upon the man, even Lot, and came near to break the door.
+Nehemiah 10:35 And to bring the firstfruits of our ground, and the firstfruits of all fruit of all trees, year by year, unto the house of the LORD:
 
-Yesterday: 3 commits to team-marketplace and 1 commit to YagodaKarpat. Private: 55 commits — a tax-comparison web app, short videos that spread God's Word, a personal automation agent and 2 other projects.
+Yesterday: added computer vision question sets and a UM exam cheat-sheet page in ai-quiz; added devflow guard hook, engines and hook changes in team-marketplace. Private: 68 commits — a tax-comparison web app, short videos that spread God's Word and 1 other project.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
