@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-07 -->
+<!-- date: 2026-12-08 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Mark 4:24 And he said unto them, Take heed what ye hear: with what measure ye mete, it shall be measured to you: and unto you that hear shall more be given.
+Job 19:7 Behold, I cry out of wrong, but I am not heard: I cry aloud, but there is no judgment.
 
-Yesterday: 40 private commits — a tax-comparison web app and short videos that spread God's Word.
+Yesterday: updated kolokwium page docs with target text cleanup, coef frame checks, and restructured steps in ai-quiz. Private: 50 commits — a tax-comparison web app and short videos that spread God's Word.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
