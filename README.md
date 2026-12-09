@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-08 -->
+<!-- date: 2026-12-09 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Job 19:7 Behold, I cry out of wrong, but I am not heard: I cry aloud, but there is no judgment.
+1 Kings 15:14 But the high places were not removed: nevertheless Asa’s heart was perfect with the LORD all his days.
 
-Yesterday: updated kolokwium page docs with target text cleanup, coef frame checks, and restructured steps in ai-quiz. Private: 50 commits — a tax-comparison web app and short videos that spread God's Word.
+Yesterday: docs: rebuilt kolokwium page in ai-quiz with sample test, markdown templates, and a-f cleaning checklist. Private: 56 commits — a tax-comparison web app, a personal automation agent and short videos that spread God's Word.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
