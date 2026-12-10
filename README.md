@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-09 -->
+<!-- date: 2026-12-10 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-1 Kings 15:14 But the high places were not removed: nevertheless Asa’s heart was perfect with the LORD all his days.
+Acts 17:17 Therefore disputed he in the synagogue with the Jews, and with the devout persons, and in the market daily with them that met with him.
 
-Yesterday: docs: rebuilt kolokwium page in ai-quiz with sample test, markdown templates, and a-f cleaning checklist. Private: 56 commits — a tax-comparison web app, a personal automation agent and short videos that spread God's Word.
+Yesterday: added adaptive short wrap in team-marketplace, released v1.4.0 of devflow. Private: 21 commits — short videos that spread God's Word and 2 other projects.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
