@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-11 -->
+<!-- date: 2026-12-12 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Matthew 15:13 But he answered and said, Every plant, which my heavenly Father hath not planted, shall be rooted up.
+Numbers 32:8 Thus did your fathers, when I sent them from Kadeshbarnea to see the land.
 
-Yesterday: optimized YagodaKarpat hero animations, css scroll reveal, and cache and gallery prefetching. Private: 27 commits — short videos that spread God's Word, a research codebase for llm agent team evaluation, a personal automation agent and 1 other project.
+Yesterday: added team-marketplace relay night queue, small-job delegation and devflow context limits, with docs toolbelt. Private: 19 commits — a tax-comparison web app, short videos that spread God's Word and 1 other project.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
