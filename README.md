@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-12 -->
+<!-- date: 2026-12-13 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Numbers 32:8 Thus did your fathers, when I sent them from Kadeshbarnea to see the land.
+Matthew 5:2 And he opened his mouth, and taught them, saying,
 
-Yesterday: added team-marketplace relay night queue, small-job delegation and devflow context limits, with docs toolbelt. Private: 19 commits — a tax-comparison web app, short videos that spread God's Word and 1 other project.
+Yesterday: 14 private commits — short videos that spread God's Word, a backup repo for portable claude configuration and a personal automation agent.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
