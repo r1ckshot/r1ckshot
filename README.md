@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-13 -->
+<!-- date: 2026-12-14 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Matthew 5:2 And he opened his mouth, and taught them, saying,
+Jeremiah 43:9 Take great stones in thine hand, and hide them in the clay in the brickkiln, which is at the entry of Pharaoh’s house in Tahpanhes, in the sight of the men of Judah;
 
-Yesterday: 14 private commits — short videos that spread God's Word, a backup repo for portable claude configuration and a personal automation agent.
+2 days ago: 14 private commits — short videos that spread God's Word, a backup repo for portable claude configuration and a personal automation agent.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
