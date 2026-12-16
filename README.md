@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-15 -->
+<!-- date: 2026-12-16 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Acts 5:3 But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land?
+Matthew 3:7 But when he saw many of the Pharisees and Sadducees come to his baptism, he said unto them, O generation of vipers, who hath warned you to flee from the wrath to come?
 
-Yesterday: 7 private commits — short videos that spread God's Word and a backup repo for portable claude configuration.
+Yesterday: added 720p mobile hero video, auto locale and language switcher in YagodaKarpat; added relay content guards, lanes and tests in team-marketplace. Private: 66 commits — a tax-comparison web app, short videos that spread God's Word, a personal automation agent and a backup repo for portable claude configuration.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
