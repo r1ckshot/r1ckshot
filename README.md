@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-16 -->
+<!-- date: 2026-12-17 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Matthew 3:7 But when he saw many of the Pharisees and Sadducees come to his baptism, he said unto them, O generation of vipers, who hath warned you to flee from the wrath to come?
+Acts 22:15 For thou shalt be his witness unto all men of what thou hast seen and heard.
 
-Yesterday: added 720p mobile hero video, auto locale and language switcher in YagodaKarpat; added relay content guards, lanes and tests in team-marketplace. Private: 66 commits — a tax-comparison web app, short videos that spread God's Word, a personal automation agent and a backup repo for portable claude configuration.
+Yesterday: 58 private commits — a tax-comparison web app, short videos that spread God's Word, a personal automation agent, a backup repo for portable claude configuration and 3 other projects.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
