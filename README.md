@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-18 -->
+<!-- date: 2026-12-19 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Revelation 16:21 And there fell upon men a great hail out of heaven, every stone about the weight of a talent: and men blasphemed God because of the plague of the hail; for the plague thereof was exceeding great.
+Romans 8:15 For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father.
 
-Yesterday: 39 private commits — a tax-comparison web app, short videos that spread God's Word, a computer vision project reading playing cards to score a card game and a personal automation agent.
+Yesterday: added devflow night skill for queued tasks, fixed its draft handling, and updated new-project template in team-marketplace. Private: 103 commits — a tax-comparison web app, a backup repo for portable claude configuration, short videos that spread God's Word, a runbook for a personal multi-project linux server and 2 other projects.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
