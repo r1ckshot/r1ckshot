@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-19 -->
+<!-- date: 2026-12-20 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Romans 8:15 For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father.
+1 Samuel 6:7 Now therefore make a new cart, and take two milch kine, on which there hath come no yoke, and tie the kine to the cart, and bring their calves home from them:
 
-Yesterday: added devflow night skill for queued tasks, fixed its draft handling, and updated new-project template in team-marketplace. Private: 103 commits — a tax-comparison web app, a backup repo for portable claude configuration, short videos that spread God's Word, a runbook for a personal multi-project linux server and 2 other projects.
+Yesterday: 1 private commit — a personal automation agent.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
