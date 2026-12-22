@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-21 -->
+<!-- date: 2026-12-22 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-2 Samuel 6:2 And David arose, and went with all the people that were with him from Baale of Judah, to bring up from thence the ark of God, whose name is called by the name of the LORD of hosts that dwelleth between the cherubims.
+1 Corinthians 11:13 Judge in yourselves: is it comely that a woman pray unto God uncovered?
 
-Yesterday: 13 private commits — a tax-comparison web app.
+Yesterday: 15 private commits — a tax-comparison web app and short videos that spread God's Word.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
