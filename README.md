@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-23 -->
+<!-- date: 2026-12-24 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Daniel 10:18 Then there came again and touched me one like the appearance of a man, and he strengthened me,
+Exodus 22:9 For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour.
 
-Yesterday: added design layout to YagodaKarpat and devflow night markers and task fits to team-marketplace. Private: 87 commits — a tax-comparison web app, a personal automation agent, a private overnight task runner for ai coding agents, a prototype website for a local church, short videos that spread God's Word, a backup repo for portable claude configuration and a runbook for a personal multi-project linux server.
+Yesterday: updated YagodaKarpat design, gallery and logo, and added night-task offers and harder tasks (1.9.0) in team-marketplace. Private: 28 commits — short videos that spread God's Word, a private overnight task runner for ai coding agents and a prototype website for a local church.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
