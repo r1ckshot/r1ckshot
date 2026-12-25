@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-24 -->
+<!-- date: 2026-12-25 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Exodus 22:9 For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour.
+Psalm 78:58 For they provoked him to anger with their high places, and moved him to jealousy with their graven images.
 
-Yesterday: updated YagodaKarpat design, gallery and logo, and added night-task offers and harder tasks (1.9.0) in team-marketplace. Private: 28 commits — short videos that spread God's Word, a private overnight task runner for ai coding agents and a prototype website for a local church.
+Yesterday: fixed seo redirects, a11y and keyboard access, updated next to 16.5.3 in YagodaKarpat and removed unused assets. Private: 18 commits — a tax-comparison web app, a prototype website for a local church and short videos that spread God's Word.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
