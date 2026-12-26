@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-25 -->
+<!-- date: 2026-12-26 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Psalm 78:58 For they provoked him to anger with their high places, and moved him to jealousy with their graven images.
+1 Chronicles 8:20 And Elienai, and Zilthai, and Eliel,
 
-Yesterday: fixed seo redirects, a11y and keyboard access, updated next to 16.5.3 in YagodaKarpat and removed unused assets. Private: 18 commits — a tax-comparison web app, a prototype website for a local church and short videos that spread God's Word.
+Yesterday: 66 private commits — a tax-comparison web app, a prototype website for a local church, short videos that spread God's Word and a private overnight task runner for ai coding agents.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
