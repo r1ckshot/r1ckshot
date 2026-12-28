@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-27 -->
+<!-- date: 2026-12-28 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Psalm 109:9 Let his children be fatherless, and his wife a widow.
+Exodus 33:10 And all the people saw the cloudy pillar stand at the tabernacle door: and all the people rose up and worshipped, every man in his tent door.
 
-Yesterday: 13 private commits — short videos that spread God's Word and a tax-comparison web app.
+Yesterday: 29 private commits — a tax-comparison web app, short videos that spread God's Word and a prototype website for a local church.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
