@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-28 -->
+<!-- date: 2026-12-29 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Exodus 33:10 And all the people saw the cloudy pillar stand at the tabernacle door: and all the people rose up and worshipped, every man in his tent door.
+Psalm 111:5 He hath given meat unto them that fear him: he will ever be mindful of his covenant.
 
-Yesterday: 29 private commits — a tax-comparison web app, short videos that spread God's Word and a prototype website for a local church.
+Yesterday: added card recognition, Keras comparison, live scoreboard and interface changes in card-reader. Private: 109 commits — a tax-comparison web app, short videos that spread God's Word, a prototype website for a local church, a private overnight task runner for ai coding agents, a runbook for a personal multi-project linux server and 1 other project.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
