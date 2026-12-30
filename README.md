@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-29 -->
+<!-- date: 2026-12-30 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Psalm 111:5 He hath given meat unto them that fear him: he will ever be mindful of his covenant.
+Leviticus 16:2 And the LORD said unto Moses, Speak unto Aaron thy brother, that he come not at all times into the holy place within the vail before the mercy seat, which is upon the ark; that he die not: for I will appear in the cloud upon the mercy seat.
 
-Yesterday: added card recognition, Keras comparison, live scoreboard and interface changes in card-reader. Private: 109 commits — a tax-comparison web app, short videos that spread God's Word, a prototype website for a local church, a private overnight task runner for ai coding agents, a runbook for a personal multi-project linux server and 1 other project.
+Yesterday: 31 private commits — short videos that spread God's Word and a prototype website for a local church.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
