@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2026-12-30 -->
+<!-- date: 2026-12-31 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Leviticus 16:2 And the LORD said unto Moses, Speak unto Aaron thy brother, that he come not at all times into the holy place within the vail before the mercy seat, which is upon the ark; that he die not: for I will appear in the cloud upon the mercy seat.
+Titus 1:9 Holding fast the faithful word as he hath been taught, that he may be able by sound doctrine both to exhort and to convince the gainsayers.
 
-Yesterday: 31 private commits — short videos that spread God's Word and a prototype website for a local church.
+Yesterday: added not-found page animation, hero flight video and daily page refresh to YagodaKarpat; added card picking and fixed card-reader layout and forecast text. Private: 67 commits — short videos that spread God's Word and a prototype website for a local church.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
