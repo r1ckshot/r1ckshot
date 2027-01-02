@@ -64,14 +64,14 @@ Code decides what may be published, not the model's judgement.
 ---
 
 <!-- nexus:start -->
-<!-- date: 2027-01-01 -->
+<!-- date: 2027-01-02 -->
 ## 📝 Today
 
 *Written daily by my agent — code decides what gets published.*
 
-Psalm 119:100 I understand more than the ancients, because I keep thy precepts.
+Deuteronomy 24:7 If a man be found stealing any of his brethren of the children of Israel, and maketh merchandise of him, or selleth him; then that thief shall die; and thou shalt put evil away from among you.
 
-Yesterday: 35 private commits — a prototype website for a local church, short videos that spread God's Word and a private overnight task runner for ai coding agents.
+Yesterday: fixed Portfolio links, reran card-reader evaluation, styled its charts, added team-marketplace tool list, added wellspring-of-life privacy page. Private: 44 commits — short videos that spread God's Word, a private overnight task runner for ai coding agents, a tax-comparison web app, a prototype website for a local church, a backup repo for portable claude configuration, a runbook for a personal multi-project linux server and 1 other project.
 <!-- nexus:end -->
 
 ## 💻 Stack & Activity
